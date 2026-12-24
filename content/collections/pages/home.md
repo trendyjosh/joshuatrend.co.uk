@@ -5,7 +5,7 @@ title: About
 layout: layout
 ---
 
-I'm a passionate software engineer from the south east of England. I have 8+ years experience developing applications in PHP, I am currently focussing on Laravel & VueJS. I work for [Cyro Cyber](https://www.cyrocyber.com), a cybersecurity consultancy and service provider.
+I'm a passionate software engineer from the south east of England. I have 8+ years experience developing applications in PHP, I am currently focussing on Laravel, VueJS and Go. I work for [Cyro Cyber](https://www.cyrocyber.com), a cybersecurity consultancy and service provider.
 
 In my spare time I enjoy camping, hiking, playing football and drinking beer.
 
