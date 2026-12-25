@@ -1,0 +1,3 @@
+joshuatrend.co.uk:80 {
+    reverse_proxy joshuatrend-staging:8080
+}
